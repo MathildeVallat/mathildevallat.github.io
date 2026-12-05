@@ -5,7 +5,7 @@ permalink: /media-coverage/
 author_profile: true
 ---
 
-Selected media coverage of: [Dry-roasted NUTS: early estimates of the regional impact of 2025 extreme weather](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5484206), co-authored with [Sehrish Usman](https://sites.google.com/view/sehrishusman/) and [Miles Parker](https://www.ecb.europa.eu/pub/research/authors/profiles/miles-parker.en.html).
+Selected media coverage of: [Dry-roasted NUTS: early estimates of the regional impact of 2025 extreme weather](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5484206), co-authored with [Sehrish Usman](https://sites.google.com/view/sehrishusman/) and [Miles Parker](https://www.ecb.europa.eu/pub/research/authors/profiles/miles-parker.en.html), and its 2026 follow-up [European summer weather extremes lowered economic output and raised food prices](https://www.nature.com/articles/s43247-026-04258-5), published in *Communications Earth & Environment*.
 
 > ##  Featured Citation
 >
@@ -17,16 +17,18 @@ This project was also presented by Sehrish at the Town Hall Brussels (European P
 
 ## International Press
 
-- The Guardian: [2025](https://www.theguardian.com/world/2025/sep/15/europes-summer-of-extreme-weather-caused-43bn-of-short-term-losses-analysis-finds), [2026](https://www.theguardian.com/commentisfree/2026/aug/05/europe-rivers-running-dry-catastrophe-danube-rhine)
+- The Guardian: [2025](https://www.theguardian.com/world/2025/sep/15/europes-summer-of-extreme-weather-caused-43bn-of-short-term-losses-analysis-finds), [August 2026](https://www.theguardian.com/commentisfree/2026/aug/05/europe-rivers-running-dry-catastrophe-danube-rhine), [December 2026](https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods)
 - [The New York Times](https://www.nytimes.com/2025/09/16/world/europe/europes-extreme-summer-weather-could-cost-it-billions.html)
+- [CNN – Quest Means Business](https://transcripts.cnn.com/show/qmb/date/2026-08-14/segment/01)
 - [POLITICO Europe](https://www.politico.eu/article/climate-change-costing-43-billion-europe-economy-extreme-weather/)
-- [Le Monde](https://www.lemonde.fr/planete/article/2025/09/15/les-evenements-climatiques-extremes-de-l-ete-2025-pourraient-entrainer-126-milliards-d-euros-de-pertes-en-europe_6641215_3244.html)
+- Le Monde: [2025](https://www.lemonde.fr/planete/article/2025/09/15/les-evenements-climatiques-extremes-de-l-ete-2025-pourraient-entrainer-126-milliards-d-euros-de-pertes-en-europe_6641215_3244.html), [2026](https://www.lemonde.fr/en/environment/article/2026/12/04/europe-s-hottest-summer-on-record-estimated-to-cost-nearly-112-billion-with-france-hardest-hit_6794779_114.html)
 - [Les Échos](https://www.lesechos.fr/monde/enjeux-internationaux/climat-ce-que-vont-couter-les-evenements-extremes-de-lete-a-la-croissance-europeenne-2186155)
 - [El País](https://elpais.com/clima-y-medio-ambiente/2025-09-15/espana-es-el-pais-europeo-que-pagara-la-factura-mas-alta-por-el-clima-extremo-de-este-verano.html)
 - [Die Zeit](https://www.zeit.de/wirtschaft/2025-09/extremwetter-sommer-kosten-eu-studie-ezb-gxe)
 - [Süddeutsche Zeitung](https://www.sueddeutsche.de/wirtschaft/extremwetter-auswirkungen-wirtschaft-li.3312531)
 - [Tagesspiegel](https://www.tagesspiegel.de/wissen/125-milliarden-euro-klimaschaden-der-sommer-2025-trifft-europa-hart-14314631.html)
 - [Information](https://www.information.dk/udland/2025/09/aarlige-klimaregning-eu-kan-loebe-naesten-1000-milliarder-kroner-faa-aar)
+- [Insurance Journal (Reuters)](https://www.insurancejournal.com/news/international/2026/08/10/880818.htm)
 
 ## Regional and General Press
 
@@ -40,3 +42,4 @@ This project was also presented by Sehrish at the Town Hall Brussels (European P
 
 - [ARTE Journal](https://www.arte.tv/fr/videos/RC-014085/arte-journal/)
 - [France Inter](https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/l-info-de-france-inter-8581041)
+- [DR](https://www.dr.dk/nyheder/viden/klima/historisk-hed-sommer-risikerer-koste-eu-s-oekonomiske-vaekst-regningen-kan-ende-paa-op-mod-1-345)
