@@ -1,0 +1,310 @@
+%-------------------------
+% Resume in Latex
+% Author : Jake Gutierrez
+% Based off of: https://github.com/sb2nov/resume
+% License : MIT
+%------------------------
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{ragged2e}                    % provides \justifying
+\setlength{\JustifyingParindent}{0pt}    % no indent inside justified blocks
+\input{glyphtounicode}
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.2in}
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+% ----------- SPACING TWEAKS -----------
+\renewcommand{\baselinestretch}{1.0}      % overall line spacing
+\setlength{\parskip}{1pt}                  % spacing between paragraphs/blocks
+\setlist[itemize]{itemsep=2pt, topsep=3pt} % default spacing within lists (overridden below)
+\titlespacing{\section}{0pt}{7pt}{6pt}   % spacing before/after section titles
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-2pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{\item\small{#1}}
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-1pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{1pt} % small gap before the item list
+}
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{8pt}
+}
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{8pt}
+}
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\newcommand{\resumeSubHeadingListStart}{%
+  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=5pt, topsep=8pt] % big gap between subheadings
+}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+% Bullet-less, left-aligned item list for entries
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0pt,label={},itemsep=1pt,parsep=0pt,topsep=2pt,partopsep=0pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-2pt}}
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+\begin{center}
+    \textbf{\Huge \scshape Mathilde Vallat}
+\end{center}
+\vspace{-10pt}
+\begin{center}
+\small
+\href{mailto:vallatmathilde@gmail.com}{vallatmathilde@gmail.com} $|$
++33 07 66 30 15 70 $|$
+\href{https://mathildevallat.github.io/}{Personal Website} $|$
+\href{https://github.com/MathildeVallat}{GitHub}
+\vspace{2mm}
+\end{center}
+
+
+%-----------FORMATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Master in Analysis and Policy in Economics (APE)}{Paris}
+      {Paris School of Economics -- ENS-PSL, EHESS, ENPC, UP1}{2026 -- Present}
+
+    \resumeSubheading
+      {Master in Quantitative Economics}{Paris}
+      {Université Paris Dauphine -- PSL}{2024 -- 2026}
+        \resumeItemListStart
+          \resumeItem{Ranked First in Class}
+          \resumeItem{Honours: summa cum laude}
+          \resumeItem{Grade: 16.2/20}
+          \resumeItem{Research Track -- Advanced Quantitative Methods in Economics}
+          % \resumeItem{Macroeconomics, Microeconomics, Econometrics, Data Analysis}
+          \resumeItem{\textit{M1 Coursework (2024--2025) — ECB Research Internship (2025--2026)}}
+        \resumeItemListEnd
+    \resumeSubheading
+      {Bachelor in Economics and Finance}{Paris}
+      {Université Paris Dauphine -- PSL}{2021 -- 2024}
+        \resumeItemListStart
+          \resumeItem{Ranked Top 5\%}
+          \resumeItem{Honours: magna cum laude}
+          \resumeItem{Grade: 15.8/20}
+          \resumeItem{Exchange Program at Thammasat University, Bangkok, Thailand, (GPA 4.00/4.00)}
+          % \resumeItem{Macroeconomics, Microeconomics, Statistics, Mathematics, Finance, Sociology, Political Science}
+        \resumeItemListEnd
+    \resumeSubheading
+      {Baccalaureate in Mathematics and Physics}{Copenhagen}
+      {Rysensteen Gymnasium}{2018 -- 2021}
+        \resumeItemListStart
+          \resumeItem{Ranked Top 1\%}
+          \resumeItem{Grade: 12.1/12}
+          \resumeItem{\textit{Danish scale, exceeds maximum of 12 through bonus point}}
+        \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+%-----------Expériences Pro-----------
+\section{Research Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Research Trainee and Consultant}{Frankfurt}
+      {Directorate General Research, European Central Bank}{Jun 2025 -- Aug 2026}
+      \resumeItemListStart
+        \resumeItem{Selected through a highly competitive process (1\% acceptance rate).}
+        \resumeItem{Supervisors: Ana Lamo, Michele Lenza, Luc Laeven}
+        \resumeItem{\textit{Main Projects: }}
+        \resumeItem{Building a database of climate indicators weighted by gridded economic activity; presented the results to 30 ECB economists.}
+        \resumeItem{Designing and conducting empirical research on AI and employment.}
+        \resumeItem{\textit{Other Projects:}}
+        \resumeItem{Developing an inflation-at-risk model and programming a DSGE model with production networks.}
+        \resumeItem{Conducting literature reviews on trade policy and other contemporary policy issues.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Research Assistant}{Copenhagen}
+      {Department of Economics, University of Copenhagen}{Jan 2025 -- Present}
+      \resumeItemListStart
+        \resumeItem{Supervisor: Jakob Roland Munch}
+        \resumeItem{\textit{Main Project:} The Impact of Offshoring and Import Competition on
+Firm-level Carbon Emissions (\textit{JAERE, 2026})}
+        \resumeItem{Preparing and analysing large-scale micro-datasets and contributing to econometric modelling and estimation using trade and Danish administrative data.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Research Assistant}{Copenhagen}
+      {Center for Economic Behavior and Inequality, University of Copenhagen}{May -- Dec 2024}
+      \resumeItemListStart
+        \resumeItem{Supervisor: Sonja Settele}
+        \resumeItem{\textit{Projects:} child penalties, mental models of education, household behaviour in times of negative interest rates and unemployment narratives; using survey data.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%-----------Teaching Experience-----------
+\section{Teaching Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Macroeconomics Tutor}{}
+      {Université Paris Dauphine -- PSL}{}
+      \resumeItemListStart
+        \resumeItem{Led weekly tutoring sessions for a class of 20 students.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%-----------Work in Progress-----------
+% \section{Work In Progress}
+%  \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt, topsep=2pt]
+%     \item{
+%      \textbf{Dry-roasted NUTS: early estimates of the regional impact of 2025 extreme weather}{\\Uni Mannheim WP, with Sehrish Usman and Miles Parker}
+%     }
+%  \end{itemize}
+%-----------Publications-----------
+\section{Publications}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {\href{https://www.nature.com/articles/s43247-026-04258-5}{European summer weather extremes lowered economic output and raised food prices}}{Dec 2026}
+      {Communications Earth \& Environment (Nature Portfolio), 7, 966}{}
+      \resumeItemListStart
+        \resumeItem{With Sehrish Usman, Guzm\'an Gonz\'alez-Torres Fern\'andez, Maximilian Kotz, Friderike Kuik, Eliza Lis, Christiane Nickel and Miles Parker}
+        \resumeItem{Coverage: \href{https://www.theguardian.com/world/2026/dec/03/extreme-weather-costs-eu-europe-2026-heat-drought-floods}{The Guardian}, \href{https://www.lemonde.fr/en/environment/article/2026/12/04/europe-s-hottest-summer-on-record-estimated-to-cost-nearly-112-billion-with-france-hardest-hit_6794779_114.html}{Le Monde}, \href{https://theconversation.com/europes-extreme-summer-cost-france-far-more-than-it-damaged-298627}{The Conversation} (op-ed)}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%-----------Working Papers-----------
+\section{Working Papers}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Dry-roasted NUTS: early estimates of the regional impact of 2025 extreme weather}{}
+      {Uni Mannheim WP, with Sehrish Usman and Miles Parker}{}
+      \resumeItemListStart
+        \resumeItem{Coverage: \href{https://www.theguardian.com/world/2025/sep/15/europes-summer-of-extreme-weather-caused-43bn-of-short-term-losses-analysis-finds}{The Guardian}, \href{https://www.lemonde.fr/planete/article/2025/09/15/les-evenements-climatiques-extremes-de-l-ete-2025-pourraient-entrainer-126-milliards-d-euros-de-pertes-en-europe_6641215_3244.html}{Le Monde}, \href{https://elpais.com/clima-y-medio-ambiente/2025-09-15/espana-es-el-pais-europeo-que-pagara-la-factura-mas-alta-por-el-clima-extremo-de-este-verano.html}{El País}, \href{https://www.politico.eu/article/climate-change-costing-43-billion-europe-economy-extreme-weather/}{POLITICO Europe}, \href{https://www.banque-france.fr/en/governors-interventions/climate-change-already-hurting-our-economies}{Banque de France}, \href{https://paulkrugman.substack.com/p/the-heat-is-on}{Paul Krugman}}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%-----------Conferences & Seminars-----------
+\section{Conferences and Seminars, attended}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt, topsep=2pt, before=\justifying]
+    \item{
+     \textbf{2026}{\\Conference on Forecasting Techniques: Artificial intelligence, economic narratives, forecasting, and risk assessment (ECB), Transatlantic Seminar on Environmental and Energy Economics (BC), DGR Invited Speaker Seminar (ECB), AI in Economics Seminar (ECB), CCC Green Seminar Series (ECB), DGR Internal Seminar (ECB).}
+     %DGR Invited Speaker Seminar (ECB), AI in Economics Seminar (ECB), DGR Internal Seminar (ECB), CCC Green Seminar Series (ECB), Virtual Seminar on Monetary Economics (CEPR), PhD Seminars (UCPH), CEBI Seminar (UCPH),Internal Seminar (PSE). , DGR Internal Seminar (ECB), CCC Green Seminar Series (ECB)
+    }
+ \end{itemize}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt, topsep=2pt, before=\justifying]
+    \item{
+     \textbf{2025}{\\Annual Conference on Nonbank Financial Institutions (ECB and NY Fed), Annual Financial Stability and Macroprudential Policy Conference (ECB), “The Next Financial Crisis?” ECB Annual Research Conference (ECB and Stanford’s Hoover Institution), Inflation: Drivers and Dynamics 2025 Conference (ECB and Cleveland Fed), Conference on Monetary Policy 2025: Bridging Science and Practice (ECB), DGR Invited Speaker Seminar (ECB), AI in Economics Seminar (ECB), DGR Internal Seminar (ECB), CCC Green Seminar Series (ECB), Virtual Seminar on Monetary Economics (CEPR), PhD Seminars (UCPH), CEBI Seminar (UCPH), Internal Seminar (PSE).}
+    }
+ \end{itemize}
+%-----------Further Education-----------
+\section{Further Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Applied Causal Inference with Big Data and AI}{}
+      {Directorate General Research, European Central Bank}{Apr 2026}
+      \vspace{-10pt}
+      \resumeItemListStart
+        \resumeItem{Lecturer: Jann Spiess (Stanford University)}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Fundamentals of Machine Learning using Python}{}
+      {Directorate General Research, European Central Bank}{Apr 2026}
+      \vspace{-10pt}
+      \resumeItemListStart
+        \resumeItem{Provider: \href{https://krisolis.ie/}{Krisolis}}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Deep Learning for Economists}{}
+      {Directorate General Research, European Central Bank}{Nov 2025}
+      \vspace{-10pt}
+      \resumeItemListStart
+        \resumeItem{Lecturer: Jesus Fernandez-Villaverde (University of Pennsylvania)}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Causal Analysis: Impact Evaluation and Causal Machine Learning}{}
+      {Directorate General Research, European Central Bank}{Nov 2025}
+      \vspace{-10pt}
+      \resumeItemListStart
+        \resumeItem{Lecturer: Martin Huber (University of Fribourg)}
+      \resumeItemListEnd
+    \resumeSubheading
+      {Ecological Transition and Social Responsibility Certificate}{}
+      {PSL Research University}{2024 -- 2025}
+    \resumeSubheading
+      {Bloomberg Market Concepts Certificate}{}
+      {Bloomberg}{Oct 2024}
+  \resumeSubHeadingListEnd
+%-----------Compétences-----------
+\section{Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt, topsep=2pt]
+    \item{
+     \textbf{Programming}{: Python, Stata, R, Matlab, Excel, Latex, SQL, Git} \\
+     \vspace{2mm}
+     \textbf{Data Management}{: Amazon Web Services, Spark, Hadoop, oTree} \\
+     \vspace{2mm}
+    \textbf{AI/Machine Learning}{: Claude Code, PyTorch, scikit-learn} \\
+    \vspace{2mm}
+    \textbf{Methods}{: Econometrics, Causal Inference, Impact Evaluation, Forecasting, Modelling} \\
+     \vspace{2mm}
+     \textbf{Languages}{: Danish (Native), French (Native), English (TOEFL -- 110/120), Spanish (Intermediate)}
+    }
+ \end{itemize}
+%-----------Leadership Experience-----------
+\section{Leadership Experience}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Head of Department}{}
+      {Challenge Spi Dauphine}{}
+      \resumeItemListStart
+        \resumeItem{Managed a team of 6 members for a year and co-organised a regatta with 800 participants and a budget of 300,000 euros.}
+      \resumeItemListEnd
+    \resumeSubheading
+      {MEP Representative}{}
+      {Model European Parliament (MEP -- BSR)}{}
+      \resumeItemListStart
+        \resumeItem{Represented the Danish student committee for the MEP; held a speech in the Austrian Parliament.}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+%-----------Interests & Activities-----------
+\section{Interests \& Activities}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt, topsep=2pt, before=\justifying]
+    \item{
+     \textbf{Sports \& Performance}{: Competitive volleyball, French national Grandes Écoles championship qualifier (VBDO -- AS Dauphine); choreographer and lead performer, year-long musical run to audiences exceeding 1,000 spectators (DO's Musical).}
+    }
+    \item{
+     \textbf{Volunteering}{: Elderly companion (Cycling Without Age, 2 yrs), youth camp animator (Don Bosco Istanbul, 1 mo), quality reviewer (Team for the Planet, 1 mo), renovator (Workaway Spain, 1 mo).}
+    }
+    \item{
+     \textbf{Student Jobs}{: Seller and team manager (Lagkagehuset, 2 yrs); Seller (Intersport, 1 yr); Waitress (Tholstrup Restauranter, 3 mos).}
+    }
+ \end{itemize}
+ %-----------References-----------
+\section{References}
+ \begin{itemize}[leftmargin=0.15in, label={}, itemsep=3pt, topsep=2pt]
+    \item{
+     \textbf{Jakob Roland Munch}{\\Professor of Economics, Department of Economics, University of Copenhagen\\Chairman at the Danish Economic Council\\jakob.roland.munch@econ.ku.dk\\}
+    \textbf{\\Ana Lamo}{\\Principal Economist, Directorate General Research, European Central Bank\\ana.lamo@ecb.europa.eu}
+    }
+ \end{itemize}
+\end{document}
