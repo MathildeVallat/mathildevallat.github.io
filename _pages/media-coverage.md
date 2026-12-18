@@ -28,6 +28,7 @@ This project was also presented by Sehrish at the Town Hall Brussels (European P
 - [Süddeutsche Zeitung](https://www.sueddeutsche.de/wirtschaft/extremwetter-auswirkungen-wirtschaft-li.3312531)
 - [Tagesspiegel](https://www.tagesspiegel.de/wissen/125-milliarden-euro-klimaschaden-der-sommer-2025-trifft-europa-hart-14314631.html)
 - [Information](https://www.information.dk/udland/2025/09/aarlige-klimaregning-eu-kan-loebe-naesten-1000-milliarder-kroner-faa-aar)
+- [The Conversation](https://theconversation.com/europes-extreme-summer-cost-france-far-more-than-it-damaged-298627) (op-ed, December 2026)
 - [Insurance Journal (Reuters)](https://www.insurancejournal.com/news/international/2026/08/10/880818.htm)
 
 ## Regional and General Press
